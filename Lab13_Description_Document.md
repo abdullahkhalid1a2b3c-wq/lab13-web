@@ -1,7 +1,7 @@
 # Lab 13: Description Document — Book Dashboard App
 
 **Course:** CS-344 Web Engineering  
-**Instructor:** Ms. Naema Asif  
+**Instructor:** Ms. Ayesha Asif  
 **Student:** Muhammad Abdullah Khalid (509741)  
 **Section:** BESE-15B  
 **Date:** 10.12.2026

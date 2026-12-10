@@ -58,7 +58,7 @@ function Footer() {
         <div className="flex flex-col sm:flex-row items-center justify-between gap-3 text-xs sm:text-sm text-slate-500">
           <p className="font-medium text-slate-600">CS-344: Web Engineering — Lab 13: Book Dashboard App</p>
           <div className="flex items-center gap-4">
-            <span>Instructor: Ms. Naema Asif</span>
+            <span>Instructor: Ms. Ayesha Asif</span>
             <span className="text-slate-300">•</span>
             <span className="font-mono text-xs">10.12.26</span>
           </div>

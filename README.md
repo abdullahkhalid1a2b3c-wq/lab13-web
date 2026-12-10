@@ -7,7 +7,7 @@ A React + Vite + Tailwind CSS application for **CS-344 Web Engineering — Lab 1
 - **Student:** Muhammad Abdullah Khalid
 - **Registration No:** 509741
 - **Section:** BESE-15B
-- **Instructor:** Ms. Naema Asif
+- **Instructor:** Ms. Ayesha Asif
 - **Repository:** https://github.com/abdullahkhalid1a2b3c-wq/lab13-web
 
 ## Features Implemented
